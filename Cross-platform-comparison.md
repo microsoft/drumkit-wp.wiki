@@ -1,6 +1,6 @@
 # Drumkit application on three different mobile phone platforms
 
-The Drumkit application was originally created for [Series 40](https://github.com/nokia-developer/drumkit-jme). Later it was also implemented for [Windows Phone 7](https://github.com/nokia-developer/drumkit-wp/wiki), [Symbian, and MeeGo 1.2 Harmattan](https://github.com/nokia-developer/drumkit-qt).
+The Drumkit application was originally created for [Series 40](https://github.com/nokia-developer/drumkit-jme). Later it was also implemented for [Windows Phone 7](https://github.com/Microsoft/drumkit-wp/wiki), [Symbian, and MeeGo 1.2 Harmattan](https://github.com/nokia-developer/drumkit-qt).
 
 The devices running WP7, Series 40, Symbian, and MeeGo 1.2 Harmattan have different screen resolutions. The Series 40 version of the application has been targeted specifically for a 240 x 320 pixels portrait resolution. Other versions have been locked to the landscape resolution. So the WP7 version has been fixed for 800x480 resolution, MeeGo 1.2 Harmattan for 854 x 480, and Symbian for 640 x 360 and 640 x 480 (the Nokia E6). In the Drumkit application this means that the graphics assets cannot be shared and need to be redrawn for each target resolution.
 
