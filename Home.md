@@ -1,4 +1,4 @@
-![Combined screenshots](https://github.com/nokia-developer/drumkit-wp/raw/master/doc/drumkit.png)
+![Combined screenshots](https://github.com/Microsoft/drumkit-wp/raw/master/doc/drumkit.png)
 
 The XNA Drumkit is a virtual drumkit that lets you play percussion sounds by tapping sound pads. You can record your beats and play them back later. It is also possible to play the drums on top of your last recording. The application has been developed purely on top of XNA.
 
@@ -7,10 +7,10 @@ The application contains two views for playing:
 * simple view with 2D pads
 * 3D drumkit view
 
-![Screenshot 1](https://github.com/nokia-developer/drumkit-wp/raw/master/doc/screenshot1.png)&nbsp;
-![Screenshot 2](https://github.com/nokia-developer/drumkit-wp/raw/master/doc/screenshot2.png)
+![Screenshot 1](https://github.com/Microsoft/drumkit-wp/raw/master/doc/screenshot1.png)&nbsp;
+![Screenshot 2](https://github.com/Microsoft/drumkit-wp/raw/master/doc/screenshot2.png)
 
-Drumkit has been also implemented for [Series 40](https://github.com/nokia-developer/drumkit-jme), [Symbian and Harmattan](https://github.com/nokia-developer/drumkit-qt). If you are interested about the differences and similarities of these implementations, take a look at the [comparison wiki page](https://github.com/nokia-developer/drumkit-wp/wiki/Cross-platform-comparison).
+Drumkit has been also implemented for [Series 40](https://github.com/nokia-developer/drumkit-jme), [Symbian and Harmattan](https://github.com/nokia-developer/drumkit-qt). If you are interested about the differences and similarities of these implementations, take a look at the [comparison wiki page](https://github.com/Microsoft/drumkit-wp/wiki/Cross-platform-comparison).
 
 ### Prerequisites
 
@@ -204,7 +204,7 @@ The wheel menu has a selection of samples for pads. It opens with a long tap and
 
 Animations use `Timer` and `TimerCallbacks`. The following update function gets called after lengthening or shortening the radius. The loop calculates new positions for wheel buttons.
 
-![Wheel](https://github.com/nokia-developer/drumkit-wp/raw/master/doc/wheel.png)
+![Wheel](https://github.com/Microsoft/drumkit-wp/raw/master/doc/wheel.png)
 
 ```c#
 private Point location;
@@ -233,7 +233,7 @@ public void Update()
 
 ### Sprite animation
 
-![Sprite](https://github.com/nokia-developer/drumkit-wp/raw/master/doc/sprite.png)
+![Sprite](https://github.com/Microsoft/drumkit-wp/raw/master/doc/sprite.png)
 
 Drumkit uses sprite animation on the record button to indicate recording state. Sprite animation is a single bitmap which contains all the frames for the animation. Frames are shown one at the time. The frames have equal width and height and the images need to be positioned correctly inside the individual frames to ensure smooth animation. `Timer` cannot be used to animate frames as with the wheel menu, but the game loop updates the frames instead. The `draw` method only draws a single frame to the `spriteBatch`.
 
